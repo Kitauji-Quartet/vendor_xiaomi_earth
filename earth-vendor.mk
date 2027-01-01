@@ -875,7 +875,7 @@ PRODUCT_PACKAGES += \
     gnss@2.1-service.xml \
     lbs_hidl_service@1.0.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    manifest_media_c2_V1_1_default.xml \
+    manifest_media_c2_V1_2_default.xml \
     vendor.silead.hardware.fingerprintext@1.0-service.xml \
     bp_kmsetkey_ca \
     ccci_mdinit \
