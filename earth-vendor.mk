@@ -875,15 +875,15 @@ PRODUCT_PACKAGES += \
     MtkGbaService \
     MtkTelephonyAssist \
     mediatek-ims-base \
-    mediatek-telephony-base \
     mediatek-ims-extension-plugin \
+    mediatek-telephony-base \
     android.hardware.biometrics.fingerprint@2.1-service.xml \
     android.hardware.usb@1.2-service-mediatekv2.xml \
     gnss-mtk.xml \
     gnss@2.1-service.xml \
     lbs_hidl_service@1.0.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    manifest_media_c2_V1_1_default.xml \
+    manifest_media_c2_V1_2_default.xml \
     vendor.silead.hardware.fingerprintext@1.0-service.xml \
     bp_kmsetkey_ca \
     ccci_mdinit \
@@ -944,5 +944,5 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libpq_prot_so
 
 PRODUCT_BOOT_JARS += \
-    mediatek-ims-base \
-    mediatek-telephony-base
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
