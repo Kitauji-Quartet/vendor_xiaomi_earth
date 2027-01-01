@@ -867,8 +867,8 @@ PRODUCT_PACKAGES += \
     MtkGbaService \
     MtkTelephonyAssist \
     mediatek-ims-base \
-    mediatek-telephony-base \
     mediatek-ims-extension-plugin \
+    mediatek-telephony-base \
     android.hardware.biometrics.fingerprint@2.1-service.xml \
     android.hardware.usb@1.2-service-mediatekv2.xml \
     gnss-mtk.xml \
@@ -936,5 +936,5 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libpq_prot_so
 
 PRODUCT_BOOT_JARS += \
-    mediatek-ims-base \
-    mediatek-telephony-base
+    system_ext:mediatek-ims-base \
+    system_ext:mediatek-telephony-base
