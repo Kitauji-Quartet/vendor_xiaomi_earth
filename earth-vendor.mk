@@ -771,6 +771,7 @@ PRODUCT_PACKAGES += \
     libteei_daemon_vfs \
     libtrm \
     libudf \
+    libunwindstack-stock \
     libutinterface_custom_md \
     libutinterface_md \
     libviagpsrpc \

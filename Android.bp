@@ -12040,10 +12040,36 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libudf.so",
             ],
             shared_libs: [
-                "libudf_shim",
                 "liblog",
                 "libbase",
-                "libunwindstack",
+                "libunwindstack-stock",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libunwindstack-stock",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libunwindstack-stock.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "liblog",
+                "liblzma",
                 "libc++",
                 "libc",
                 "libm",
@@ -14805,7 +14831,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libsink-mtk.so",
             ],
             shared_libs: [
-                "libsink-mtk_shim",
+                "libstagefright_surface_utils",
                 "libaudioclient_shim",
                 "libbinder",
                 "libcutils",
